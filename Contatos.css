@@ -1,0 +1,253 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: auto;
+    font-size: 16px;
+    font-family: 'Satoshi', sans-serif;
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 12px;
+    }
+
+    .rodízio .logo {
+        width: 6rem;
+    }
+
+    nav .search-container {
+        position: absolute;
+        top: 150px;
+        right: 1px;
+        width: 0;
+        overflow: hidden;
+        transition: width 0.3s ease-in-out, padding 0.3s ease-in-out;
+      }
+
+}
+
+.slogan {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+/* Header */
+header {
+    width: 100%;
+}
+
+.rodízio {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(113, 16, 16);
+    padding: 10px;
+}
+
+.logo {
+    width: 85px;
+    animation: pulso infinite alternate 1.5s;
+}
+
+@keyframes pulso {
+    0% {
+        transform: scale(1.1);
+    }
+}
+
+/* Navegação */
+nav {
+    background-color: rgb(19, 91, 21);
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+}
+
+#searchable-items {
+    display: flex;
+    gap: 25px;
+    font-family: 'Satoshi', sans-serif;
+    list-style-type: none;
+}
+
+.links,
+.aul {
+  text-decoration: none;
+  color: white;
+  transition: 0.1s;
+}
+
+.asócio {
+  text-decoration: none;
+  color: white;
+}
+
+.asócio:hover {
+  border-radius: 5px;
+  padding: 3px;
+  background-color: rgba(19, 91, 21, 0.8);
+}
+
+.aul:hover {
+  border-radius: 5px;
+  padding: 3px;
+  background-color: rgba(200, 9, 9, 0.636);
+}
+
+.ícones {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.ícone1:hover,
+.ícone2:hover,
+.ícone3:hover {
+    transition: 0.5s;
+    transform: scale(1.3);
+}
+
+#zap,
+#insta,
+#lupa {
+    color: black;
+    padding: 5px;
+    border-radius: 100%;
+    background-color: white;
+}
+
+#zap:hover,
+#insta:hover,
+#lupa:hover {
+    transform: scale(1.8);
+}
+
+.search-container {
+    position: absolute;
+    top: 104px;
+    right: 4%;
+    width: 0;
+    overflow: hidden;
+    transition: width 0.3s ease-in-out, padding 0.3s ease-in-out;
+  }
+  
+  .search-container input {
+    width: 200px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+  }
+
+  /* Estilos gerais para o layout */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Centralizando o conteúdo principal */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 1)),
+        /* Degradê preto */
+        url('margarita-pizza-with-mushrooms-tomato-sauce.jpg') no-repeat center center;
+    /* Imagem de pizza */
+    height: 100vh;
+    padding: 20px;
+}
+
+/* Estilo para o container de contato */
+.contato-container {
+    background-color: #ffffff;
+    padding: 20px;
+    padding-bottom: 120px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Estilo para o título */
+.contato-container h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Estilo para a descrição */
+.contato-container p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Estilo para os labels */
+.contato-container label {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Estilo para os inputs e textarea */
+.contato-container input,
+.contato-container textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Estilo para o botão */
+.contato-container button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+.contato-container button:hover {
+    background-color: #e75714;
+}
+
+/* Estilo para o formulário em dispositivos menores */
+@media (max-width: 600px) {
+    .contato-container {
+        padding: 15px;
+    }
+
+    .contato-container h2 {
+        font-size: 1.5rem;
+    }
+
+    .contato-container p {
+        font-size: 1rem;
+    }
+}

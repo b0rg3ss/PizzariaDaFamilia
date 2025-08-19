@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="João Borges">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pizzaria Pizza da Família</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.min.js">
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="rodízio">
+
+            <img class="logo" src="pizza.webp" alt="logo">
+
+            <div class="slogan">
+                <h1><a class="asócio" href="Contatos.html">Faça parte da família</a></h1>
+            </div>
+
+        </div>
+
+        <nav>
+            <ul id="searchable-items">
+                <li><a class="aul" href="index.html">Home</a></li>
+                <li><a class="aul" href="cadápios.html">Cardápios</a></li>
+                <li><a class="aul" href="Delivey.html">Delivery</a></li>
+                <li><a class="aul" href="Contatos.html">Contatos</a></li>
+            </ul>
+
+            <div class="ícones">
+                <div class="ícone1">
+                    <a class="links" href="https://api.whatsapp.com/send/?phone=91991377547&text&type=phone_number&app_absent=0"><i id="zap" class="bi bi-whatsapp"></i></a>
+                </div>
+
+                <div class="ícone2">
+                    <a class="links" href="https://www.instagram.com/jborges_11/" target="_blank"><i id="insta"
+                            class="bi bi-instagram"></i></a>
+                </div>
+
+                <div class="ícone3">
+                    <a class="links" href="#"><i id="lupa" class="bi bi-search"></i></a>
+                </div>
+
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="O que você procura?">
+                </div>
+
+            </div>
+
+
+        </nav>
+
+    </header>
+
+    <main>
+        <div class="conteúdo">
+            <h1>O sabor que une famílias!</h1>
+            <h3>Peça já a sua pizza e aproveite momentos inesquecíveis.</h3>
+        </div>
+
+        <div class="divp">
+
+            <a href="cadápios.html"><img class="flutuante" src="—Pngtree—vegetable italian slice piece pizza_15897644.png"
+                    alt="flutua"></a>
+
+        </div>
+
+    </main>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const searchIcon = document.getElementById("lupa");
+            const searchContainer = document.querySelector(".search-container");
+            const searchInput = document.getElementById("search-input");
+
+            searchIcon.addEventListener("click", function (event) {
+                event.preventDefault();
+                if (searchContainer.style.width === "0px" || searchContainer.style.width === "") {
+                    searchContainer.style.width = "220px";
+                    searchContainer.style.padding = "8px";
+                    searchInput.style.opacity = "1";
+                    searchInput.focus();
+                } else {
+                    searchContainer.style.width = "0px";
+                    searchContainer.style.padding = "0px";
+                    searchInput.style.opacity = "0";
+                }
+            });
+
+            document.addEventListener("click", function (event) {
+                if (!searchContainer.contains(event.target) && event.target !== searchIcon) {
+                    searchContainer.style.width = "0px";
+                    searchContainer.style.padding = "0px";
+                    searchInput.style.opacity = "0";
+                }
+            });
+
+            searchInput.addEventListener("keypress", function (event) {
+                if (event.key === "Enter") {
+                    alert("Buscando por: " + searchInput.value);
+                    searchContainer.style.width = "0px";
+                    searchContainer.style.padding = "0px";
+                    searchInput.style.opacity = "0";
+                }
+            });
+        });
+
+        function searchSite() {
+            let input = document.getElementById("search-input").value.toLowerCase();
+            let items = document.querySelectorAll("#searchable-items li");
+
+            items.forEach(item => {
+                let text = item.innerText.toLowerCase();
+                if (text.includes(input)) {
+                    item.style.display = "block";
+                } else {
+                    item.style.display = "none";
+                }
+            });
+        }
+
+        document.getElementById("search-input").addEventListener("keypress", function (event) {
+            if (event.key === "Enter") {
+                let input = document.getElementById("search-input").value.toLowerCase();
+                let links = document.querySelectorAll("#searchable-items li a");
+
+                for (let link of links) {
+                    if (link.innerText.toLowerCase().includes(input)) {
+                        window.location.href = link.href; // Redireciona para a página encontrada
+                        return;
+                    }
+                }
+
+                alert("Nenhum resultado encontrado!"); // Caso não tenha correspondência
+            }
+        });
+
+
+
+    </script>
+
+
+
+</body>
+
+</html>

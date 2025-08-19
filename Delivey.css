@@ -1,0 +1,203 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: auto;
+    font-size: 16px;
+    font-family: 'Satoshi', sans-serif;
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 12px;
+    }
+
+    .rodízio .logo {
+        width: 6rem;
+    }
+
+    nav .search-container {
+        position: absolute;
+        top: 150px;
+        right: 1px;
+        width: 0;
+        overflow: hidden;
+        transition: width 0.3s ease-in-out, padding 0.3s ease-in-out;
+    }
+
+}
+
+.slogan {
+    display: inline;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+/* Header */
+header {
+    width: 100%;
+}
+
+.rodízio {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(113, 16, 16);
+    padding: 10px;
+}
+
+.logo {
+    width: 85px;
+    animation: pulso infinite alternate 1.5s;
+}
+
+@keyframes pulso {
+    0% {
+        transform: scale(1.1);
+    }
+}
+
+/* Navegação */
+nav {
+    background-color: rgb(19, 91, 21);
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+}
+
+#searchable-items {
+    display: flex;
+    gap: 25px;
+    font-family: 'Satoshi', sans-serif;
+    list-style-type: none;
+}
+
+.links,
+.aul {
+    text-decoration: none;
+    color: white;
+    transition: 0.1s;
+}
+
+.asócio {
+    text-decoration: none;
+    color: white;
+}
+
+.asócio:hover {
+    border-radius: 5px;
+    padding: 3px;
+    background-color: rgba(19, 91, 21, 0.8);
+}
+
+.aul:hover {
+    border-radius: 5px;
+    padding: 3px;
+    background-color: rgba(200, 9, 9, 0.636);
+}
+
+.ícones {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.ícone1:hover,
+.ícone2:hover,
+.ícone3:hover {
+    transition: 0.5s;
+    transform: scale(1.3);
+}
+
+#zap,
+#insta,
+#lupa {
+    color: black;
+    padding: 5px;
+    border-radius: 100%;
+    background-color: white;
+}
+
+#zap:hover,
+#insta:hover,
+#lupa:hover {
+    transform: scale(1.8);
+}
+
+.search-container {
+    position: absolute;
+    top: 104px;
+    right: 4%;
+    width: 0;
+    overflow: hidden;
+    transition: width 0.3s ease-in-out, padding 0.3s ease-in-out;
+}
+
+.search-container input {
+    width: 200px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+main {
+    background:
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 1)),
+        /* Degradê preto */
+        url('margarita-pizza-with-mushrooms-tomato-sauce.jpg') no-repeat center center;
+    /* Imagem de pizza */
+    background-size: cover;
+    display: flex;
+    color: white;
+    padding: 50px;
+    height: calc(100vh - 100px);
+    justify-content: center;
+}
+
+.order-form {
+    background: rgba(200, 9, 9, 0.651);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+}
+
+.order-form h2 {
+    margin-bottom: 10px;
+}
+
+.order-form input, .order-form select, .order-form button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+.order-form button {
+    background-color: rgba(19, 91, 21);
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+.order-form button:hover {
+    background-color: #d62839c0;
+}
